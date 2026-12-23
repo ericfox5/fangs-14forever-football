@@ -1,0 +1,8 @@
+- First release of Fang's 14Forever (0.1, "2026 Dynasty Edition") as a one-file installer for RPCS3
+- Installs over unmodded NCAA Football 14 (update 1.02) or College Football Revamped V21
+- Its own game in RPCS3 with its own saves (F14F00138); your NCAA Football 14 is not changed
+- Added teams now in alphabetical order in team select
+- Own uniforms for Jacksonville State, Sam Houston, Kennesaw State, UConn and UMass
+- 20 more Army uniforms; uniform list fixes for UConn, Army, Navy and Western Michigan
+- Road to Glory comes in a later update
+- Download: about 7.1 GB (8.3 GB from an unmodded game)
